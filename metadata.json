@@ -1,0 +1,6 @@
+{
+  "name": "Find What's Lost",
+  "description": "Smart campus Lost & Found portal with Gemini Vision photo analysis and semantic similarity matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
